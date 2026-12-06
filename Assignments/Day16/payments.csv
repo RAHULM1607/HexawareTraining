@@ -1,0 +1,7 @@
+paymentId,amount,paymentMode
+P101,5000,UPI
+P102,2500,CARD
+P103,invalid,CASH
+P104,3000,UPI
+P105,-500,CARD
+P106,1500,CASH
